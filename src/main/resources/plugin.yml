@@ -1,0 +1,26 @@
+name: MoBoxGame-Menu
+main: org.moboxmc.MoBoxGame.Menu.MoBoxGameMenu
+version: 0.1.0
+author: MoBoxMC
+description: MoBoxGame Spigot 通用箱子菜单基础插件
+website: https://github.com/MoBoxMC/MoBoxGame-Menu
+api-version: '1.13'
+depend: [MoBoxGame-Lib]
+softdepend: [PlaceholderAPI]
+
+commands:
+  menu:
+    description: MoBoxGame 通用菜单管理命令
+    usage: /menu <status|reload|open <player> <menuId>>
+    permission: moboxgame.menu.use
+    permission-message: "§c你没有执行这个操作的权限"
+
+permissions:
+  moboxgame.menu.use:
+    description: 允许使用 MoBoxGame 通用菜单
+    default: true
+  moboxgame.menu.admin:
+    description: 允许管理 MoBoxGame 通用菜单
+    default: op
+    children:
+      moboxgame.menu.use: true

@@ -1,0 +1,52 @@
+# 通用静态菜单示例。业务插件可以复制本文件结构到自己的 menus/ 目录。
+id: example
+size: 27
+title: "&8MoBoxGame 菜单示例 &7({page}/{total_pages})"
+permission: moboxgame.menu.use
+
+# 可选布局；每个字符对应 symbols 中的一项，空格表示留空。
+layout:
+  - "#########"
+  - "#       #"
+  - "#########"
+
+symbols:
+  "#":
+    material: STAINED_GLASS_PANE
+    data: 15
+    name: " "
+
+items:
+  close:
+    slot: 22
+    material: BARRIER
+    name: "&c关闭"
+    lore:
+      - "&7点击关闭当前菜单"
+    action:
+      type: close
+
+pagination:
+  content-slots: [10, 11, 12, 13, 14, 15, 16]
+  page-size: 7
+  previous-slot: 18
+  next-slot: 26
+  previous:
+    material: ARROW
+    name: "&e上一页"
+    lore:
+      - "&7当前：&f{page}/{total_pages}"
+  next:
+    material: ARROW
+    name: "&e下一页"
+    lore:
+      - "&7当前：&f{page}/{total_pages}"
+  items:
+    - material: PAPER
+      name: "&b示例条目 &f{index}"
+      lore:
+        - "&7这是静态分页加载器的占位示例。"
+      action:
+        type: run-command
+        command: menu help
+      repeat: 12

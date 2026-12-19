@@ -1,0 +1,24 @@
+# MoBoxGame-Menu 玩家可见消息
+prefix: "&b[墨盒次元] &r"
+
+general:
+  no-permission: "&c你没有执行这个操作的权限"
+  player-only: "&c这个命令只能由玩家执行"
+  internal-error: "&c发生内部错误，请联系管理员"
+  unknown-menu: "&c菜单不存在或尚未注册：&e{menu}"
+  menu-permission: "&c你没有打开这个菜单的权限"
+  player-offline: "&c玩家不在线：&e{player}"
+
+command:
+  help-header: "&bMoBoxGame-Menu 命令帮助"
+  help-status: "&e/menu status &7- 查看菜单运行状态"
+  help-reload: "&e/menu reload &7- 重新加载配置、消息与静态菜单"
+  help-open: "&e/menu open <player> <menuId> &7- 为在线玩家打开菜单"
+
+admin:
+  status: "&b菜单状态 &7| &fLib: &e{server_id} &7| &f注册菜单: &e{registered} &7| &f活动会话: &e{sessions} &7| &f版本: &e{version}"
+  opened: "&a已为 &e{player} &a打开菜单 &e{menu}"
+  open-failed: "&c菜单 &e{menu} &c打开失败，请检查控制台日志"
+  reload-success: "&a配置、消息与静态菜单已重新加载"
+  reload-failed: "&c重载失败，请检查控制台日志"
+  unknown-command: "&c未知子命令，请使用 /menu help"

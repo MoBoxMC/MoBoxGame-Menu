@@ -1,0 +1,40 @@
+# MoBoxGame-Menu 基础行为配置
+# 这里只保存通用菜单行为，不放任何服务器业务菜单。
+config-version: 1
+
+# 输出额外的菜单生命周期、会话和动作调试日志。
+debug: false
+
+# MenuProvider 未明确给出有效大小时使用的默认箱子行数对应大小。
+# 必须是 9、18、27、36、45、54 之一。
+default-size: 27
+
+# 是否取消玩家在菜单打开时对自己背包区域的普通点击、Shift 点击、数字键和拖拽。
+# 顶层菜单点击始终会被取消，本项只会影响玩家背包区域。
+intercept-player-inventory: true
+
+session:
+  # 单个玩家的嵌套打开历史上限，超过后丢弃最早记录。
+  max-history: 16
+
+actions:
+  # /menu 动作允许执行的玩家命令白名单，只比较命令首段（不含斜杠）。
+  # 不在白名单内的 run-command 动作会被拒绝并记录警告。
+  command-allowlist:
+    - menu
+    - spawn
+    - lobby
+
+integration:
+  # PlaceholderAPI 存在时启用 %placeholder% 解析；缺失时文本保持原样。
+  placeholderapi-enabled: true
+
+filler:
+  # 全局默认填充物。单个静态菜单可在 menus/*.yml 中覆盖。
+  enabled: true
+  material: STAINED_GLASS_PANE
+  data: 15
+  amount: 1
+  name: " "
+  lore: []
+  glowing: false
